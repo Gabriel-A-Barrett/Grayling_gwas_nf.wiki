@@ -3,6 +3,9 @@
 
 [ ] Build a Literature Review 
 
+[ ] Explore NCBI for any applicable genome reads
+
 [ ] Formulate Questions and Hypotheses
+
 
 
